@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "demon_awakening",
+  "version": "${version}",
+  "name": "พลังปีศาจที่ตื่นขึ้น (Awakened Demon Power)",
+  "description": "เมื่อเลือดเหลือ 1 หัวใจ ปีศาจจะเสนอพลังให้เจ้า...",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.demonawakening.DemonAwakening"],
+    "client": ["com.demonawakening.client.DemonAwakeningClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
